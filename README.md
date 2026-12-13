@@ -10,7 +10,9 @@ walkability audit, vertical circulation, and a self-contained WebGL viewer.
 
 ## View it
 
-Open **[`viewer/woodfield_viewer.html`](viewer/woodfield_viewer.html)** in any
+**Live: [woodfield-mall-3d.vercel.app](https://woodfield-mall-3d.vercel.app)**
+
+Or open **[`viewer/woodfield_viewer.html`](viewer/woodfield_viewer.html)** in any
 modern browser. It's fully self-contained (three.js + the model are inlined —
 no server, no network needed):
 
